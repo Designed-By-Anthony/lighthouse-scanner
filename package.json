@@ -1,0 +1,49 @@
+{
+  "name": "@anthony/lighthouse-scanner",
+  "version": "0.1.0",
+  "description": "Run a Google Lighthouse audit on any URL via the PageSpeed Insights API. Returns scored Performance / SEO / Accessibility / Best Practices and a plain-English summary. Workers-safe (no Node-only APIs).",
+  "keywords": [
+    "lighthouse",
+    "pagespeed",
+    "psi",
+    "seo",
+    "performance",
+    "audit",
+    "core-web-vitals",
+    "cloudflare-workers"
+  ],
+  "homepage": "https://designedbyanthony.com/lighthouse",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Designed-By-Anthony/lighthouse-scanner.git"
+  },
+  "license": "MIT",
+  "author": "Anthony Jones <anthony@designedbyanthony.com> (https://designedbyanthony.com)",
+  "type": "module",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "exports": {
+    ".": {
+      "import": "./src/index.ts",
+      "types": "./src/index.ts"
+    }
+  },
+  "bin": "./bin/lighthouse-scanner.ts",
+  "files": [
+    "src",
+    "bin",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "tsc --emitDeclarationOnly --declaration --outDir dist"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.6.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
